@@ -66,7 +66,7 @@
 
 Vidu is a generative video AI platform from Shengshu Technology (ShengShu / 生数科技), built on the company's U-ViT diffusion-transformer architecture. The Vidu API turns text prompts, still images, and reference subjects into short video clips with features like text-to-video, image-to-video, reference-to-video (multi-entity / character consistency), start-and-end frame interpolation, and video upscaling. The API is a REST create-then-poll service - callers submit an asynchronous generation task, then poll the task status endpoint (or receive a callback) for the finished video URL. Access is open to individual developers and businesses on a prepaid, credit-based model with no application required.
 
-**Areas:** Video Generation · AI Video · Generative AI · Image-to-Video · Reference-to-Video · U-ViT · Diffusion
+**Areas:** Video Generation · AI Video · Generative AI · Image-to-Video · Reference-to-Video · U-ViT · Diffusion Models
 
 ## Vidu on APIs.io
 
@@ -85,7 +85,25 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Vidu Ai Agentic Access](https://apis.io/agentic-access/vidu-ai/vidu-ai-agentic-access/)
+- [Vidu Agentic Access](https://apis.io/agentic-access/vidu-ai/vidu-ai-agentic-access/)
+
+#### JSON Schema (7)
+
+The data models the API reads and writes.
+
+- [Img2VideoRequest](https://apis.io/schemas/vidu-ai/vidu-ai-img2-video-request/)
+- [Reference2VideoRequest](https://apis.io/schemas/vidu-ai/vidu-ai-reference2-video-request/)
+- [StartEnd2VideoRequest](https://apis.io/schemas/vidu-ai/vidu-ai-start-end2-video-request/)
+- [TaskCreated](https://apis.io/schemas/vidu-ai/vidu-ai-task-created/)
+- [TaskStatus](https://apis.io/schemas/vidu-ai/vidu-ai-task-status/)
+- [Text2VideoRequest](https://apis.io/schemas/vidu-ai/vidu-ai-text2-video-request/)
+- [UpscaleRequest](https://apis.io/schemas/vidu-ai/vidu-ai-upscale-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vidu Ai Context](https://apis.io/jsonld/vidu-ai/vidu-ai-context/)
 
 #### Collections (3)
 
@@ -95,29 +113,36 @@ Postman and Open Collection request collections.
 - [Vidu Generation API](https://apis.io/collections/vidu-ai/open-vidu-ai-generation-api/)
 - [Vidu Generation Tasks API](https://apis.io/collections/vidu-ai/open-vidu-ai-tasks-api/)
 
-#### Security (1)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Vidu API Rules](https://apis.io/rules/vidu-ai/vidu-ai-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Vidu Ai Authentication](https://apis.io/security/vidu-ai/vidu-ai-authentication/)
+- [Vidu Authentication](https://apis.io/security/vidu-ai/vidu-ai-authentication/)
+- [Vidu Domain Security](https://apis.io/security/vidu-ai/vidu-ai-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Vidu Ai Plans Pricing](https://apis.io/plans/vidu-ai/vidu-ai-plans-pricing/)
+- [Vidu Plans Pricing](https://apis.io/plans/vidu-ai/vidu-ai-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Vidu Ai Rate Limits](https://apis.io/rate-limits/vidu-ai/vidu-ai-rate-limits/)
+- [Vidu Rate Limits](https://apis.io/rate-limits/vidu-ai/vidu-ai-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Vidu Ai Finops](https://apis.io/finops/vidu-ai/vidu-ai-finops/)
+- [Vidu Finops](https://apis.io/finops/vidu-ai/vidu-ai-finops/)
 
 ## Where to find this API
 
@@ -125,23 +150,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.vidu.com)
 - [Documentation](https://platform.vidu.com/docs)
+- [API reference](https://www.vidu.com/home/reference)
+- [Pricing](https://www.vidu.com/pricing)
+- [Support](https://www.vidu.com/help-center)
 - [Blog](https://www.vidu.com/blog)
+- [Terms of service](https://www.vidu.com/terms)
+- [Privacy policy](https://www.vidu.com/privacy)
 - [GitHub](https://github.com/shengshu-ai)
 
 ## API Evangelist rating
 
-**Kin Score 17.0** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 19.3** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 23.1 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Contract quality | 25.8 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 24.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -152,7 +182,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -164,6 +194,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 5.5** — AI & Biometrics
 
