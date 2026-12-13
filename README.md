@@ -150,6 +150,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.vidu.com)
 - [Documentation](https://platform.vidu.com/docs)
+- [Getting started](https://platform.vidu.com/docs/overview/introduction)
 - [API reference](https://www.vidu.com/home/reference)
 - [Pricing](https://www.vidu.com/pricing)
 - [Support](https://www.vidu.com/help-center)
